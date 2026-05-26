@@ -1,8 +1,18 @@
+# Virtual Environment
 venv/
 __pycache__/
 *.pyc
+
+# Build / Distribution folders
 dist/
 build/
 *.spec
+
+# Installer output
 Output/
+
+# Temporary files
 *.exe
+*.log
+Thumbs.db
+.DS_Store
